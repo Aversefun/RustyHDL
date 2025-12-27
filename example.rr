@@ -1,0 +1,94 @@
+mod math {
+    pub comb logic inc(x: u32) -> u32 {
+        x + 1
+    }
+
+    pub comb logic is_done(x: u32) -> bool {
+        x == 10
+    }
+}
+
+mod defs {
+    pub enum State {
+        Idle,
+        Count,
+        Done,
+    }
+}
+
+pub component Counter {
+    // Interface
+    pub in start: u32;
+    pub in enable: bool;
+
+    pub out reg value: u32;
+    pub out wire done: bool;
+
+    // Internal state
+    reg state: defs::State = defs::State::Idle;
+
+    on reset {
+        state.next = defs::State::Idle;
+        value.next = start;
+    }
+
+    comb logic drive_outputs() {
+        done = state.cur == defs::State::Done;
+    }
+
+    #[label = "`Counter` control"]
+    on sys.rising {
+        match state.cur {
+            defs::State::Idle => {
+                if enable {
+                    state.next = defs::State::Count;
+                }
+            }
+
+            defs::State::Count => {
+                let next = math::inc(value.cur);
+                value.next = next;
+
+                if math::is_done(next) {
+                    state.next = defs::State::Done;
+                }
+            }
+
+            defs::State::Done => {
+                // implicit hold
+            }
+        }
+    }
+}
+
+// everything not in a component is implicitly in a "Top" component
+
+inst c1: Counter;
+inst c2: Counter;
+
+// An input wire at pin 5
+in wire input: bool @ 5;
+
+// An output wire at pin 4 with an associated register.
+out reg wire both_done: bool @ 4;
+
+comb logic drive_inputs() {
+    c1.start = 0;
+    c2.start = 5;
+}
+
+latched c1.enable = true;
+latched c2.enable = false;
+
+on reset {}
+
+#[label = "done control"]
+on sys.rising {
+    if c1.done {
+        c1.enable.next = false;
+        c2.enable.next = true;
+    } else if c2.done {
+        c2.enable.next = false;
+        both_done.next = true;
+    }
+}

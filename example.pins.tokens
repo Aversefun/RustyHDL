@@ -1,0 +1,58 @@
+[
+    Token {
+        value: Ident(
+            IdentRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 29,
+            end_byte: Some(
+                38,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 39,
+            end_byte: Some(
+                40,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 41,
+            end_byte: Some(
+                43,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 43,
+            end_byte: Some(
+                44,
+            ),
+        },
+    },
+]

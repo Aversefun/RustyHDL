@@ -1,0 +1,4662 @@
+[
+    Token {
+        value: KwMod,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 0,
+            end_byte: Some(
+                3,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 4,
+            end_byte: Some(
+                8,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 9,
+            end_byte: Some(
+                10,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 15,
+            end_byte: Some(
+                18,
+            ),
+        },
+    },
+    Token {
+        value: KwComb,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 19,
+            end_byte: Some(
+                23,
+            ),
+        },
+    },
+    Token {
+        value: KwLogic,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 24,
+            end_byte: Some(
+                29,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                1,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 30,
+            end_byte: Some(
+                33,
+            ),
+        },
+    },
+    Token {
+        value: OpenParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 33,
+            end_byte: Some(
+                34,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                2,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 34,
+            end_byte: Some(
+                35,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 35,
+            end_byte: Some(
+                36,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                3,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 37,
+            end_byte: Some(
+                40,
+            ),
+        },
+    },
+    Token {
+        value: CloseParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 40,
+            end_byte: Some(
+                41,
+            ),
+        },
+    },
+    Token {
+        value: ThinArrow,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 42,
+            end_byte: Some(
+                44,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                3,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 45,
+            end_byte: Some(
+                48,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 49,
+            end_byte: Some(
+                50,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                2,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 59,
+            end_byte: Some(
+                60,
+            ),
+        },
+    },
+    Token {
+        value: Plus,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 61,
+            end_byte: Some(
+                62,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 63,
+            end_byte: Some(
+                64,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 69,
+            end_byte: Some(
+                70,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 76,
+            end_byte: Some(
+                79,
+            ),
+        },
+    },
+    Token {
+        value: KwComb,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 80,
+            end_byte: Some(
+                84,
+            ),
+        },
+    },
+    Token {
+        value: KwLogic,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 85,
+            end_byte: Some(
+                90,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                4,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 91,
+            end_byte: Some(
+                98,
+            ),
+        },
+    },
+    Token {
+        value: OpenParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 98,
+            end_byte: Some(
+                99,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                2,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 99,
+            end_byte: Some(
+                100,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 100,
+            end_byte: Some(
+                101,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                3,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 102,
+            end_byte: Some(
+                105,
+            ),
+        },
+    },
+    Token {
+        value: CloseParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 105,
+            end_byte: Some(
+                106,
+            ),
+        },
+    },
+    Token {
+        value: ThinArrow,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 107,
+            end_byte: Some(
+                109,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                5,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 110,
+            end_byte: Some(
+                114,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 115,
+            end_byte: Some(
+                116,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                2,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 125,
+            end_byte: Some(
+                126,
+            ),
+        },
+    },
+    Token {
+        value: EqEq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 127,
+            end_byte: Some(
+                129,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                1,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 130,
+            end_byte: Some(
+                132,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 137,
+            end_byte: Some(
+                138,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 139,
+            end_byte: Some(
+                140,
+            ),
+        },
+    },
+    Token {
+        value: KwMod,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 142,
+            end_byte: Some(
+                145,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 146,
+            end_byte: Some(
+                150,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 151,
+            end_byte: Some(
+                152,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 157,
+            end_byte: Some(
+                160,
+            ),
+        },
+    },
+    Token {
+        value: KwEnum,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 161,
+            end_byte: Some(
+                165,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 166,
+            end_byte: Some(
+                171,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 172,
+            end_byte: Some(
+                173,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                8,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 182,
+            end_byte: Some(
+                186,
+            ),
+        },
+    },
+    Token {
+        value: Comma,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 186,
+            end_byte: Some(
+                187,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                9,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 196,
+            end_byte: Some(
+                201,
+            ),
+        },
+    },
+    Token {
+        value: Comma,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 201,
+            end_byte: Some(
+                202,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                10,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 211,
+            end_byte: Some(
+                215,
+            ),
+        },
+    },
+    Token {
+        value: Comma,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 215,
+            end_byte: Some(
+                216,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 221,
+            end_byte: Some(
+                222,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 223,
+            end_byte: Some(
+                224,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 226,
+            end_byte: Some(
+                229,
+            ),
+        },
+    },
+    Token {
+        value: KwComponent,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 230,
+            end_byte: Some(
+                239,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                11,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 240,
+            end_byte: Some(
+                247,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 248,
+            end_byte: Some(
+                249,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 271,
+            end_byte: Some(
+                274,
+            ),
+        },
+    },
+    Token {
+        value: KwIn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 275,
+            end_byte: Some(
+                277,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                12,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 278,
+            end_byte: Some(
+                283,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 283,
+            end_byte: Some(
+                284,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                3,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 285,
+            end_byte: Some(
+                288,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 288,
+            end_byte: Some(
+                289,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 294,
+            end_byte: Some(
+                297,
+            ),
+        },
+    },
+    Token {
+        value: KwIn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 298,
+            end_byte: Some(
+                300,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 301,
+            end_byte: Some(
+                307,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 307,
+            end_byte: Some(
+                308,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                5,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 309,
+            end_byte: Some(
+                313,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 313,
+            end_byte: Some(
+                314,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 320,
+            end_byte: Some(
+                323,
+            ),
+        },
+    },
+    Token {
+        value: KwOut,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 324,
+            end_byte: Some(
+                327,
+            ),
+        },
+    },
+    Token {
+        value: KwReg,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 328,
+            end_byte: Some(
+                331,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                14,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 332,
+            end_byte: Some(
+                337,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 337,
+            end_byte: Some(
+                338,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                3,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 339,
+            end_byte: Some(
+                342,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 342,
+            end_byte: Some(
+                343,
+            ),
+        },
+    },
+    Token {
+        value: KwPub,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 348,
+            end_byte: Some(
+                351,
+            ),
+        },
+    },
+    Token {
+        value: KwOut,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 352,
+            end_byte: Some(
+                355,
+            ),
+        },
+    },
+    Token {
+        value: KwWire,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 356,
+            end_byte: Some(
+                360,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                15,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 361,
+            end_byte: Some(
+                365,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 365,
+            end_byte: Some(
+                366,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                5,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 367,
+            end_byte: Some(
+                371,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 371,
+            end_byte: Some(
+                372,
+            ),
+        },
+    },
+    Token {
+        value: KwReg,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 400,
+            end_byte: Some(
+                403,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                16,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 404,
+            end_byte: Some(
+                409,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 409,
+            end_byte: Some(
+                410,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 411,
+            end_byte: Some(
+                415,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 415,
+            end_byte: Some(
+                417,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 417,
+            end_byte: Some(
+                422,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 423,
+            end_byte: Some(
+                424,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 425,
+            end_byte: Some(
+                429,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 429,
+            end_byte: Some(
+                431,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 431,
+            end_byte: Some(
+                436,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 436,
+            end_byte: Some(
+                438,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                8,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 438,
+            end_byte: Some(
+                442,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 442,
+            end_byte: Some(
+                443,
+            ),
+        },
+    },
+    Token {
+        value: KwOn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 449,
+            end_byte: Some(
+                451,
+            ),
+        },
+    },
+    Token {
+        value: KwReset,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 452,
+            end_byte: Some(
+                457,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 458,
+            end_byte: Some(
+                459,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                16,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 468,
+            end_byte: Some(
+                473,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 473,
+            end_byte: Some(
+                474,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 474,
+            end_byte: Some(
+                478,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 479,
+            end_byte: Some(
+                480,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 481,
+            end_byte: Some(
+                485,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 485,
+            end_byte: Some(
+                487,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 487,
+            end_byte: Some(
+                492,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 492,
+            end_byte: Some(
+                494,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                8,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 494,
+            end_byte: Some(
+                498,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 498,
+            end_byte: Some(
+                499,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                14,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 508,
+            end_byte: Some(
+                513,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 513,
+            end_byte: Some(
+                514,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 514,
+            end_byte: Some(
+                518,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 519,
+            end_byte: Some(
+                520,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                12,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 521,
+            end_byte: Some(
+                526,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 526,
+            end_byte: Some(
+                527,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 532,
+            end_byte: Some(
+                533,
+            ),
+        },
+    },
+    Token {
+        value: KwComb,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 539,
+            end_byte: Some(
+                543,
+            ),
+        },
+    },
+    Token {
+        value: KwLogic,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 544,
+            end_byte: Some(
+                549,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                18,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 550,
+            end_byte: Some(
+                563,
+            ),
+        },
+    },
+    Token {
+        value: OpenParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 563,
+            end_byte: Some(
+                564,
+            ),
+        },
+    },
+    Token {
+        value: CloseParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 564,
+            end_byte: Some(
+                565,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 566,
+            end_byte: Some(
+                567,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                15,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 576,
+            end_byte: Some(
+                580,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 581,
+            end_byte: Some(
+                582,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                16,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 583,
+            end_byte: Some(
+                588,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 588,
+            end_byte: Some(
+                589,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                19,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 589,
+            end_byte: Some(
+                592,
+            ),
+        },
+    },
+    Token {
+        value: EqEq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 593,
+            end_byte: Some(
+                595,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 596,
+            end_byte: Some(
+                600,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 600,
+            end_byte: Some(
+                602,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 602,
+            end_byte: Some(
+                607,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 607,
+            end_byte: Some(
+                609,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                10,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 609,
+            end_byte: Some(
+                613,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 613,
+            end_byte: Some(
+                614,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 619,
+            end_byte: Some(
+                620,
+            ),
+        },
+    },
+    Token {
+        value: Pound,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 626,
+            end_byte: Some(
+                627,
+            ),
+        },
+    },
+    Token {
+        value: OpenBracket,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 627,
+            end_byte: Some(
+                628,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                20,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 628,
+            end_byte: Some(
+                633,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 634,
+            end_byte: Some(
+                635,
+            ),
+        },
+    },
+    Token {
+        value: Str(
+            StrRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 636,
+            end_byte: Some(
+                655,
+            ),
+        },
+    },
+    Token {
+        value: CloseBracket,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 655,
+            end_byte: Some(
+                656,
+            ),
+        },
+    },
+    Token {
+        value: KwOn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 661,
+            end_byte: Some(
+                663,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                21,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 664,
+            end_byte: Some(
+                667,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 667,
+            end_byte: Some(
+                668,
+            ),
+        },
+    },
+    Token {
+        value: KwRising,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 668,
+            end_byte: Some(
+                674,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 675,
+            end_byte: Some(
+                676,
+            ),
+        },
+    },
+    Token {
+        value: KwMatch,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 685,
+            end_byte: Some(
+                690,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                16,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 691,
+            end_byte: Some(
+                696,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 696,
+            end_byte: Some(
+                697,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                19,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 697,
+            end_byte: Some(
+                700,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 701,
+            end_byte: Some(
+                702,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 715,
+            end_byte: Some(
+                719,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 719,
+            end_byte: Some(
+                721,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 721,
+            end_byte: Some(
+                726,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 726,
+            end_byte: Some(
+                728,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                8,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 728,
+            end_byte: Some(
+                732,
+            ),
+        },
+    },
+    Token {
+        value: FatArrow,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 733,
+            end_byte: Some(
+                735,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 736,
+            end_byte: Some(
+                737,
+            ),
+        },
+    },
+    Token {
+        value: KwIf,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 754,
+            end_byte: Some(
+                756,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 757,
+            end_byte: Some(
+                763,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 764,
+            end_byte: Some(
+                765,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                16,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 786,
+            end_byte: Some(
+                791,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 791,
+            end_byte: Some(
+                792,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 792,
+            end_byte: Some(
+                796,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 797,
+            end_byte: Some(
+                798,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 799,
+            end_byte: Some(
+                803,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 803,
+            end_byte: Some(
+                805,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 805,
+            end_byte: Some(
+                810,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 810,
+            end_byte: Some(
+                812,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                9,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 812,
+            end_byte: Some(
+                817,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 817,
+            end_byte: Some(
+                818,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 835,
+            end_byte: Some(
+                836,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 849,
+            end_byte: Some(
+                850,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 864,
+            end_byte: Some(
+                868,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 868,
+            end_byte: Some(
+                870,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 870,
+            end_byte: Some(
+                875,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 875,
+            end_byte: Some(
+                877,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                9,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 877,
+            end_byte: Some(
+                882,
+            ),
+        },
+    },
+    Token {
+        value: FatArrow,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 883,
+            end_byte: Some(
+                885,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 886,
+            end_byte: Some(
+                887,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                22,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 904,
+            end_byte: Some(
+                907,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 908,
+            end_byte: Some(
+                912,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 913,
+            end_byte: Some(
+                914,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 915,
+            end_byte: Some(
+                919,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 919,
+            end_byte: Some(
+                921,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                1,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 921,
+            end_byte: Some(
+                924,
+            ),
+        },
+    },
+    Token {
+        value: OpenParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 924,
+            end_byte: Some(
+                925,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                14,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 925,
+            end_byte: Some(
+                930,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 930,
+            end_byte: Some(
+                931,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                19,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 931,
+            end_byte: Some(
+                934,
+            ),
+        },
+    },
+    Token {
+        value: CloseParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 934,
+            end_byte: Some(
+                935,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 935,
+            end_byte: Some(
+                936,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                14,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 953,
+            end_byte: Some(
+                958,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 958,
+            end_byte: Some(
+                959,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 959,
+            end_byte: Some(
+                963,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 964,
+            end_byte: Some(
+                965,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 966,
+            end_byte: Some(
+                970,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 970,
+            end_byte: Some(
+                971,
+            ),
+        },
+    },
+    Token {
+        value: KwIf,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 989,
+            end_byte: Some(
+                991,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                0,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 992,
+            end_byte: Some(
+                996,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 996,
+            end_byte: Some(
+                998,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                4,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 998,
+            end_byte: Some(
+                1005,
+            ),
+        },
+    },
+    Token {
+        value: OpenParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1005,
+            end_byte: Some(
+                1006,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1006,
+            end_byte: Some(
+                1010,
+            ),
+        },
+    },
+    Token {
+        value: CloseParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1010,
+            end_byte: Some(
+                1011,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1012,
+            end_byte: Some(
+                1013,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                16,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1034,
+            end_byte: Some(
+                1039,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1039,
+            end_byte: Some(
+                1040,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1040,
+            end_byte: Some(
+                1044,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1045,
+            end_byte: Some(
+                1046,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1047,
+            end_byte: Some(
+                1051,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1051,
+            end_byte: Some(
+                1053,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1053,
+            end_byte: Some(
+                1058,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1058,
+            end_byte: Some(
+                1060,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                10,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1060,
+            end_byte: Some(
+                1064,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1064,
+            end_byte: Some(
+                1065,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1082,
+            end_byte: Some(
+                1083,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1096,
+            end_byte: Some(
+                1097,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                6,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1111,
+            end_byte: Some(
+                1115,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1115,
+            end_byte: Some(
+                1117,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                7,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1117,
+            end_byte: Some(
+                1122,
+            ),
+        },
+    },
+    Token {
+        value: PathSep,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1122,
+            end_byte: Some(
+                1124,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                10,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1124,
+            end_byte: Some(
+                1128,
+            ),
+        },
+    },
+    Token {
+        value: FatArrow,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1129,
+            end_byte: Some(
+                1131,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1132,
+            end_byte: Some(
+                1133,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1179,
+            end_byte: Some(
+                1180,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1189,
+            end_byte: Some(
+                1190,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1195,
+            end_byte: Some(
+                1196,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1197,
+            end_byte: Some(
+                1198,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                23,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1269,
+            end_byte: Some(
+                1273,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                24,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1274,
+            end_byte: Some(
+                1276,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1276,
+            end_byte: Some(
+                1277,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                11,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1278,
+            end_byte: Some(
+                1285,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1285,
+            end_byte: Some(
+                1286,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                23,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1287,
+            end_byte: Some(
+                1291,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                25,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1292,
+            end_byte: Some(
+                1294,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1294,
+            end_byte: Some(
+                1295,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                11,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1296,
+            end_byte: Some(
+                1303,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1303,
+            end_byte: Some(
+                1304,
+            ),
+        },
+    },
+    Token {
+        value: KwIn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1332,
+            end_byte: Some(
+                1334,
+            ),
+        },
+    },
+    Token {
+        value: KwWire,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1335,
+            end_byte: Some(
+                1339,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                26,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1340,
+            end_byte: Some(
+                1345,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1345,
+            end_byte: Some(
+                1346,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                5,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1347,
+            end_byte: Some(
+                1351,
+            ),
+        },
+    },
+    Token {
+        value: At,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1352,
+            end_byte: Some(
+                1353,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                2,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1354,
+            end_byte: Some(
+                1355,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1355,
+            end_byte: Some(
+                1356,
+            ),
+        },
+    },
+    Token {
+        value: KwOut,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1414,
+            end_byte: Some(
+                1417,
+            ),
+        },
+    },
+    Token {
+        value: KwReg,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1418,
+            end_byte: Some(
+                1421,
+            ),
+        },
+    },
+    Token {
+        value: KwWire,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1422,
+            end_byte: Some(
+                1426,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                27,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1427,
+            end_byte: Some(
+                1436,
+            ),
+        },
+    },
+    Token {
+        value: Colon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1436,
+            end_byte: Some(
+                1437,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                5,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1438,
+            end_byte: Some(
+                1442,
+            ),
+        },
+    },
+    Token {
+        value: At,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1443,
+            end_byte: Some(
+                1444,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                3,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1445,
+            end_byte: Some(
+                1446,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1446,
+            end_byte: Some(
+                1447,
+            ),
+        },
+    },
+    Token {
+        value: KwComb,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1449,
+            end_byte: Some(
+                1453,
+            ),
+        },
+    },
+    Token {
+        value: KwLogic,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1454,
+            end_byte: Some(
+                1459,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                28,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1460,
+            end_byte: Some(
+                1472,
+            ),
+        },
+    },
+    Token {
+        value: OpenParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1472,
+            end_byte: Some(
+                1473,
+            ),
+        },
+    },
+    Token {
+        value: CloseParen,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1473,
+            end_byte: Some(
+                1474,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1475,
+            end_byte: Some(
+                1476,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                24,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1481,
+            end_byte: Some(
+                1483,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1483,
+            end_byte: Some(
+                1484,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                12,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1484,
+            end_byte: Some(
+                1489,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1490,
+            end_byte: Some(
+                1491,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                4,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1492,
+            end_byte: Some(
+                1493,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1493,
+            end_byte: Some(
+                1494,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                25,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1499,
+            end_byte: Some(
+                1501,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1501,
+            end_byte: Some(
+                1502,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                12,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1502,
+            end_byte: Some(
+                1507,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1508,
+            end_byte: Some(
+                1509,
+            ),
+        },
+    },
+    Token {
+        value: NumLit(
+            NumLitRef(
+                2,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1510,
+            end_byte: Some(
+                1511,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1511,
+            end_byte: Some(
+                1512,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1513,
+            end_byte: Some(
+                1514,
+            ),
+        },
+    },
+    Token {
+        value: KwLatched,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1516,
+            end_byte: Some(
+                1523,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                24,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1524,
+            end_byte: Some(
+                1526,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1526,
+            end_byte: Some(
+                1527,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1527,
+            end_byte: Some(
+                1533,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1534,
+            end_byte: Some(
+                1535,
+            ),
+        },
+    },
+    Token {
+        value: KwTrue,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1536,
+            end_byte: Some(
+                1540,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1540,
+            end_byte: Some(
+                1541,
+            ),
+        },
+    },
+    Token {
+        value: KwLatched,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1542,
+            end_byte: Some(
+                1549,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                25,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1550,
+            end_byte: Some(
+                1552,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1552,
+            end_byte: Some(
+                1553,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1553,
+            end_byte: Some(
+                1559,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1560,
+            end_byte: Some(
+                1561,
+            ),
+        },
+    },
+    Token {
+        value: KwFalse,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1562,
+            end_byte: Some(
+                1567,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1567,
+            end_byte: Some(
+                1568,
+            ),
+        },
+    },
+    Token {
+        value: KwOn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1570,
+            end_byte: Some(
+                1572,
+            ),
+        },
+    },
+    Token {
+        value: KwReset,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1573,
+            end_byte: Some(
+                1578,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1579,
+            end_byte: Some(
+                1580,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1580,
+            end_byte: Some(
+                1581,
+            ),
+        },
+    },
+    Token {
+        value: Pound,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1583,
+            end_byte: Some(
+                1584,
+            ),
+        },
+    },
+    Token {
+        value: OpenBracket,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1584,
+            end_byte: Some(
+                1585,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                20,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1585,
+            end_byte: Some(
+                1590,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1591,
+            end_byte: Some(
+                1592,
+            ),
+        },
+    },
+    Token {
+        value: Str(
+            StrRef(
+                1,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1593,
+            end_byte: Some(
+                1607,
+            ),
+        },
+    },
+    Token {
+        value: CloseBracket,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1607,
+            end_byte: Some(
+                1608,
+            ),
+        },
+    },
+    Token {
+        value: KwOn,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1609,
+            end_byte: Some(
+                1611,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                21,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1612,
+            end_byte: Some(
+                1615,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1615,
+            end_byte: Some(
+                1616,
+            ),
+        },
+    },
+    Token {
+        value: KwRising,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1616,
+            end_byte: Some(
+                1622,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1623,
+            end_byte: Some(
+                1624,
+            ),
+        },
+    },
+    Token {
+        value: KwIf,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1629,
+            end_byte: Some(
+                1631,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                24,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1632,
+            end_byte: Some(
+                1634,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1634,
+            end_byte: Some(
+                1635,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                15,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1635,
+            end_byte: Some(
+                1639,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1640,
+            end_byte: Some(
+                1641,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                24,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1650,
+            end_byte: Some(
+                1652,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1652,
+            end_byte: Some(
+                1653,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1653,
+            end_byte: Some(
+                1659,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1659,
+            end_byte: Some(
+                1660,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1660,
+            end_byte: Some(
+                1664,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1665,
+            end_byte: Some(
+                1666,
+            ),
+        },
+    },
+    Token {
+        value: KwFalse,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1667,
+            end_byte: Some(
+                1672,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1672,
+            end_byte: Some(
+                1673,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                25,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1682,
+            end_byte: Some(
+                1684,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1684,
+            end_byte: Some(
+                1685,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1685,
+            end_byte: Some(
+                1691,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1691,
+            end_byte: Some(
+                1692,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1692,
+            end_byte: Some(
+                1696,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1697,
+            end_byte: Some(
+                1698,
+            ),
+        },
+    },
+    Token {
+        value: KwTrue,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1699,
+            end_byte: Some(
+                1703,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1703,
+            end_byte: Some(
+                1704,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1709,
+            end_byte: Some(
+                1710,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                29,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1711,
+            end_byte: Some(
+                1715,
+            ),
+        },
+    },
+    Token {
+        value: KwIf,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1716,
+            end_byte: Some(
+                1718,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                25,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1719,
+            end_byte: Some(
+                1721,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1721,
+            end_byte: Some(
+                1722,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                15,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1722,
+            end_byte: Some(
+                1726,
+            ),
+        },
+    },
+    Token {
+        value: OpenBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1727,
+            end_byte: Some(
+                1728,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                25,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1737,
+            end_byte: Some(
+                1739,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1739,
+            end_byte: Some(
+                1740,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                13,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1740,
+            end_byte: Some(
+                1746,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1746,
+            end_byte: Some(
+                1747,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1747,
+            end_byte: Some(
+                1751,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1752,
+            end_byte: Some(
+                1753,
+            ),
+        },
+    },
+    Token {
+        value: KwFalse,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1754,
+            end_byte: Some(
+                1759,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1759,
+            end_byte: Some(
+                1760,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                27,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1769,
+            end_byte: Some(
+                1778,
+            ),
+        },
+    },
+    Token {
+        value: Dot,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1778,
+            end_byte: Some(
+                1779,
+            ),
+        },
+    },
+    Token {
+        value: Ident(
+            IdentRef(
+                17,
+            ),
+        ),
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1779,
+            end_byte: Some(
+                1783,
+            ),
+        },
+    },
+    Token {
+        value: Eq,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1784,
+            end_byte: Some(
+                1785,
+            ),
+        },
+    },
+    Token {
+        value: KwTrue,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1786,
+            end_byte: Some(
+                1790,
+            ),
+        },
+    },
+    Token {
+        value: Semicolon,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1790,
+            end_byte: Some(
+                1791,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1796,
+            end_byte: Some(
+                1797,
+            ),
+        },
+    },
+    Token {
+        value: CloseBrace,
+        span: Span {
+            file: FileRef(
+                0,
+            ),
+            start_byte: 1798,
+            end_byte: Some(
+                1799,
+            ),
+        },
+    },
+]
